@@ -1,0 +1,8 @@
+List of python dependencies required:
+
+streamlit
+pandas
+nltk
+emoji
+contractions
+openpyxl

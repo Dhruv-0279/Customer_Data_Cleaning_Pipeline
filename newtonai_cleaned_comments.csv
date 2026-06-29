@@ -1,0 +1,21 @@
+Comment,Word_Count_Before,Cleaned_Comment,Is_Valid,Word_Count_After
+I can't believe this didn't work properly.,7,cannot believe not work properly,TRUE,5
+"You're going to love it, I would've bought two.",9,going love would bought two,TRUE,5
+"It's not what I expected, but we'll see.",8,not expected see,TRUE,3
+I haven't seen such bad service before.,7,not seen bad service,TRUE,4
+This is soooooooo coooool!,4,soo cool,TRUE,2
+I am veeery angry with the deeelay.,7,veery angry deelay,TRUE,3
+The food was baaaad.,4,food baad,TRUE,2
+Reallllly????? This is insaaaaane.,4,really insaane,TRUE,2
+The item was <b>broken</b> when it arrived.,7,item broken arrived,TRUE,3
+<div>Please contact support</div>,3,please contact support,TRUE,3
+"Great product! <a href=""http://link.com"">Click here</a>",5,great product click,TRUE,3
+Why is the text format <i>italic</i>,6,text format italic,TRUE,3
+I love this so much! ❤️❤️❤️ 😍,7,love much,TRUE,2
+Terrible quality 😡 👎 Do not buy! 🚫,8,terrible quality not buy,TRUE,4
+"Just okay. 🤷‍♂️ Not great, not terrible.",7,okay not great not terrible,TRUE,5
+Fire service! 🔥🔥🔥 💯,4,fire service,TRUE,2
+I can't believe how goooood this is! ❤️,8,cannot believe good,TRUE,3
+Don't buy this... it's terrrrible 👎 <b>Waste of money</b>.,9,not buy terrible waste money,TRUE,5
+You're kidding right? The size is waaaay too small! 😡,10,kidding right size waay small,TRUE,5
+OMG!!! This represents the best purchase I've ever made! 😀,10,omg represents best purchase ever made,TRUE,6
